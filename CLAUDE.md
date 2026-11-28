@@ -13,7 +13,7 @@ UX 디자이너 박기웅의 웹 포트폴리오 저장소. GitHub Pages로 `mai
 
 ## 새 세션이 먼저 할 일
 
-1. Giwoong 지식 아카이브를 읽는다 (MCP 도구 `giwoong__knowledge_*`, 프로젝트 이름 `대신증권`).
+1. 비공개 저장소 `giwoong-park/mysec-vault`의 `knowledge/대신증권/`를 읽는다 (읽기 권한으로 연결 → clone → `git lfs pull --include="knowledge/대신증권/**"`). Giwoong 커넥터(`giwoong__knowledge_*`, 프로젝트 `대신증권`)로도 같은 자료를 볼 수 있다.
    - `knowledge_read(project="대신증권")` → `지식.md`(사양·결정 정리) + `개요.md`
    - `노트/2026-11-28_*_웹 포트폴리오 제작 착수*` → **이 작업의 인계 노트(가장 먼저)**
    - `노트/2026-11-19_2104_포트폴리오 V16 최종 디자인*` → 확정된 8장 문구 (웹 원고의 원천)
